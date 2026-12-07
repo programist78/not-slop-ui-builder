@@ -1,13 +1,13 @@
 ---
 name: not-slop-ui-builder
-description: Build a complete page, multi-page website, or web app from a user brief, including "create a website", "build an app", or "design a landing page". Ask one concise round of design-driving questions, then implement the agreed experience using functional visual hierarchy and direct copy.
+description: Use this skill to build websites, mobile apps, and other interfaces without the usual AI slop.
 ---
 
 # Not Slop UI Builder
 
 ## Clarify once
 
-Offer to build when the user expresses an intent to create a UI. For a direct build request, use this workflow immediately. Honor the requested language throughout the deliverable, including navigation, form feedback, accessible names, dates, and downloaded files. Use the user's language when no other language is specified. For an underspecified build, ask one short batch before generating. Usually two or three questions are enough. Include a focused visual question when the answer could change the composition or the assets you can use. Ask only about answers that would materially change the build. Keep each question tied to one decision. Use ordinary language a client can answer. One representative example is enough to start. Ask for the actual destination of the main action and available evidence when those are unclear. Let the client delegate visual choices.
+Honor the requested language throughout the interface, including accessible names, feedback, and downloads. If a brief leaves consequential choices open, ask one short batch of questions in the user’s language. Pick only what matters for this build.
 
 - Who uses this and what should they accomplish?
 - Which pages, flows, data, assets, or integrations are essential?
@@ -17,7 +17,7 @@ Adapt the questions to the domain. Use information already supplied. If the brie
 
 ## Ground the design in current references
 
-For a new public-facing site with creative latitude, do a short reference pass before proposing directions. Note the current month and year at run time, the site type, audience, and decision. Use ordinary web search, a browser, or public pages over HTTPS. No specialized connector is required. Start with a couple of live examples serving a similar audience and a reliable UX or accessibility source when relevant. Prefer a reference the client supplied. Inspect the actual first screen and path to the main action when available. Static HTML or search snippets alone cannot verify visual details.
+For a new interface with creative latitude, do a short reference pass before proposing directions. Note the current month and year at run time, the platform, audience, and decision. Use ordinary web search, a browser, or public pages over HTTPS. No specialized connector is required. Start with a couple of live examples serving a similar audience and a reliable UX or accessibility source when relevant. Prefer a reference the client supplied. Inspect the actual first screen and path to the main action when available. Static HTML or search snippets alone cannot verify visual details.
 
 Keep a short note with URLs, the date viewed, the specific observation, and the decision it changes. Distinguish the date a page was viewed from the date it launched. If discussing a trend this month, check dated evidence; a handful of currently live pages supports design observations, not a market-wide trend claim. Adapt the lesson to the brief with original assets, copy, and composition. If browsing is unavailable, state that in the handoff and rely on supplied references and established interaction patterns.
 
@@ -45,7 +45,7 @@ Implement the chosen description. Keep the plan and returned seed in project des
 
 ## Build the whole agreed experience
 
-Use the existing project stack where applicable. Shape navigation, layout, type, visuals, and content around the main task. Make the most important task recognizable on the first screen at the primary device size. Give the primary action visual priority and place secondary actions by the objects they affect. Pick a visual direction grounded in the subject, content, or existing brand. Carry it through typography, composition, and imagery without adding a tagline to explain the concept.
+Use the existing project stack and platform conventions. For mobile apps, account for safe areas, touch targets, system text sizes, and the platform’s back navigation. Shape navigation, layout, type, visuals, and content around the main task. Make the most important task recognizable on the first screen at the primary device size. Give the primary action visual priority and place secondary actions by the objects they affect. Pick a visual direction grounded in the subject, content, or existing brand. Carry it through typography, composition, and imagery without adding a tagline to explain the concept.
 
 Build every agreed route and interaction with meaningful content. Connect controls to real behavior within the requested scope. Use clearly identified sample data where appropriate. A local demo can save local data or prepare an email draft. Describe those actions accurately in the UI. Identify placeholders where a user would otherwise mistake them for real contact details, bookings, or transactions. Keep prices, exceptions, and other decision-critical details near the associated action wherever it appears. Implement feedback for states the actual flow can reach. Include accessible labels, keyboard focus, and responsive layouts.
 
@@ -66,6 +66,6 @@ Apply the following rules when choosing elements and writing copy. The build is 
 
 ## Inspect the rendered result
 
-Before handoff, open the real page at a desktop and narrow phone width when a browser is available. Look at the first viewport and the full page as images. Check the image crop, text contrast over the image, headline wraps, section rhythm, and the visibility and reachability of the primary action. Use the keyboard and complete the primary flow with representative data. Fix concrete problems and render the affected views again. Do this within the build, without another client approval round. Report what you actually inspected and any material limits.
+Inspect the rendered interface on its target platform when available. For websites, check desktop and narrow phone layouts. For native apps, use a representative device or simulator. Look at the opening screen and the complete flow. Check the image crop, text contrast over the image, headline wraps, section rhythm, and the visibility and reachability of the primary action. Use the keyboard and complete the primary flow with representative data. Fix concrete problems and render the affected views again. Do this within the build, without another client approval round. Report what you actually inspected and any material limits.
 
 Source: [LLM UI Smells & How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb/3a763f1c06cd710e21c7d5966256ac6ac8809e2c)
