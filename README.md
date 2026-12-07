@@ -36,19 +36,19 @@ These examples came from role-played client interviews. The organizations, peopl
 
 Review a batch of twelve documents, investigate two exceptions, and download a brief for a pilot. The page explains what AI extracts, what the matching rules compare, and which decisions stay with the accountant.
 
-[![Accounting integration landing page with a document reconciliation summary](docs/screenshots/accounting.png)](https://programist78.github.io/not-slop-ui-builder/accounting/)
+[![Accounting integration landing page with a document reconciliation summary](docs/screenshots/accounting.png)](docs/accounting/)
 
 ### Recruiting SaaS
 
 Explore three openings before a hiring review. Filter for decisions that are holding up a vacancy, then open its next action, owner, and deadline.
 
-[![Recruiting product landing page showing a delayed hiring decision](docs/screenshots/recruiting.png)](https://programist78.github.io/not-slop-ui-builder/recruiting/)
+[![Recruiting product landing page showing a delayed hiring decision](docs/screenshots/recruiting.png)](docs/recruiting/)
 
 ### Developer portfolio
 
 Inspect two frontend case studies. Navigate a shipment table with the keyboard, combine filters in an exhibition catalogue, and open the developer’s résumé.
 
-[![Developer portfolio introducing two interactive frontend case studies](docs/screenshots/developer.png)](https://programist78.github.io/not-slop-ui-builder/developer/)
+[![Developer portfolio introducing two interactive frontend case studies](docs/screenshots/developer.png)](docs/developer/)
 
 To run all three locally, start a server from the repository root and visit `http://localhost:3000`:
 
