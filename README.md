@@ -7,7 +7,7 @@ I wrote it after reading birep’s [*LLM UI Smells & How to Avoid Them*](https:/
 ## Install
 
 ```sh
-npx skills add programist78/not-slop-ui-builder --skill not-slop-ui-builder
+npx skills add pvasylets/not-slop-ui-builder --skill not-slop-ui-builder
 ```
 
 ## Use it
