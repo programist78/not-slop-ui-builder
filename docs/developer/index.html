@@ -10,40 +10,51 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header frame">
-    <a class="identity" href="./" aria-label="Anna Belova, home">Anna Belova<span>.</span></a>
-    <nav aria-label="Portfolio navigation">
-      <a href="#work">Projects</a>
-      <a href="#resume">Résumé</a>
-    </nav>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="identity" href="./" aria-label="Anna Belova, home">Anna Belova</a>
+      <nav aria-label="Portfolio navigation">
+        <a href="#work">Projects</a>
+        <a href="#resume">Résumé</a>
+      </nav>
+    </div>
   </header>
   <main id="main">
     <section class="intro frame" aria-labelledby="headline">
-      <div>
-        <h1 id="headline">Interfaces for<br> complex data<span>.</span></h1>
-        <p>I’m Anna Belova, a frontend developer working with React and TypeScript. I build tables, filters, and catalogs that are easy to use with a keyboard.</p>
-        <div class="actions">
-          <a class="primary" href="#resume">View résumé</a>
-          <a class="quiet" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+      <div class="intro-story">
+        <h1 id="headline">Anna Belova</h1>
+        <p class="role">Frontend Developer</p>
+        <p class="intro-copy">I build React and TypeScript interfaces you can use without reaching for a mouse. Try reviewing a delivery with the arrow keys and Enter.</p>
+        <div class="intro-actions">
+          <a class="primary" href="#resume">View résumé <span aria-hidden="true">↓</span></a>
+          <a class="secondary" href="#supply">Try the shipment demo</a>
         </div>
       </div>
-      <aside class="index" aria-label="Featured projects">
-        <a href="#supply"><span>Shipment Review</span><small>Shipment reconciliation</small><span class="arrow" aria-hidden="true"></span></a>
-        <a href="#route"><span>Exhibition Finder</span><small>Exhibition catalog</small><span class="arrow" aria-hidden="true"></span></a>
-      </aside>
+      <img class="portrait" src="assets/anna.webp" width="1200" height="800" alt="Portrait of Anna Belova" fetchpriority="high">
     </section>
 
-    <section class="work frame" id="work" aria-label="Projects">
-      <article class="case" id="supply">
+    <section class="work frame" aria-labelledby="work">
+      <h2 class="work-title" id="work">Selected projects</h2>
+      <ul class="covers">
+        <li>
+          <a class="cover shipment-cover" href="#supply">
+            <img src="assets/shipment.webp" width="768" height="1024" alt="">
+            <div><p>Shipment Review</p><p>Compare what was expected with what arrived.</p></div>
+            <span class="arrow" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a class="cover exhibition-cover" href="#route">
+            <img src="assets/exhibition.webp" width="768" height="1024" alt="">
+            <div><p>Exhibition Finder</p><p>Find exhibitions by date and topic.</p></div>
+            <span class="arrow" aria-hidden="true"></span>
+          </a>
+        </li>
+      </ul>
+      <article class="case" id="supply" aria-labelledby="supply-title" tabindex="-1">
         <div class="case-copy">
-          <h2>Shipment Review</h2>
-          <p class="case-lead">Compare expected and received quantities.</p>
-          <p>I built a keyboard-navigable table with a pinned shipment column and a filter for discrepancies. The shipment ID stays visible as you scroll horizontally, and you can open any shipment’s details from its row.</p>
-          <div class="case-note">
-            <h3>Interaction details</h3>
-            <p>Tab takes you to the shipment controls. Use the arrow keys to browse rows and Enter to open a shipment. The details stay visible while you move between rows.</p>
-            <p>If filtering hides the selected shipment, the first visible shipment opens. Focus stays on the filter.</p>
-          </div>
+          <h2 id="supply-title">Shipment Review</h2>
+          <p>I built the shipment table with keyboard navigation, a pinned ID column, and a filter that shows where quantities differ. Select a row to compare expected and received quantities.</p>
         </div>
 
         <section class="demo supply" aria-labelledby="supply-demo">
@@ -51,6 +62,7 @@
             <div><p class="demo-type">Interactive demo</p><h3 id="supply-demo">Shipment log</h3></div>
             <label class="difference"><input id="difference" type="checkbox"> Discrepancies only</label>
           </div>
+          <p class="table-note">Scroll the table to see all columns.</p>
           <div class="table-scroll">
             <table>
               <caption class="sr-only">Sample shipments</caption>
@@ -68,18 +80,16 @@
             <strong>SH-084</strong><span>Expected 120 · received 120</span><span>Quantities match</span>
           </div>
         </section>
+        <details class="case-note">
+          <summary>Keyboard behavior</summary>
+          <p>Arrow keys move focus. Enter opens the focused shipment. If a filter hides the selected shipment, the first visible one opens and focus stays on the filter.</p>
+        </details>
       </article>
 
-      <article class="case route-case" id="route">
+      <article class="case route-case" id="route" aria-labelledby="route-title" tabindex="-1">
         <div class="case-copy">
-          <h2>Exhibition Finder</h2>
-          <p class="case-lead">An exhibition catalog designed for phones.</p>
-          <p>I implemented date and topic filters, an empty state, and keyboard navigation. Each listing keeps the title, date, and venue together so exhibitions are easy to compare on a phone.</p>
-          <div class="case-note">
-            <h3>Interaction details</h3>
-            <p>Date and topic filters work together. Choose May 23 and Illustration to see the empty state. Both filters keep their selected values.</p>
-            <p>The filters use native select controls. Reset returns focus to the date so you can choose new filters with the keyboard.</p>
-          </div>
+          <h2 id="route-title">Exhibition Finder</h2>
+          <p>I built the date and topic filters for this mobile catalog, including keyboard navigation and a clear way to recover when no exhibitions match.</p>
         </div>
 
         <section class="demo catalogue" aria-labelledby="route-demo">
@@ -101,6 +111,10 @@
             <button type="button" class="reset" id="reset">Reset filters</button>
           </div>
         </section>
+        <details class="case-note">
+          <summary>Filter behavior</summary>
+          <p>Choose May 23 and Illustration to see the empty state. The filters keep their values until you reset, and reset moves focus back to the date.</p>
+        </details>
       </article>
     </section>
 
@@ -116,6 +130,6 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer frame"><span>Anna Belova</span><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <footer class="site-footer frame"><span>Anna Belova is a fictional developer. The portrait and project covers are illustrations.</span><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>

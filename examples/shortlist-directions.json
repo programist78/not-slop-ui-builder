@@ -1,0 +1,12 @@
+{
+  "brief_id": "shortlist-hiring-review",
+  "constraints": [
+    "Keep the English copy, cobalt brand, hiring team photograph and accessible focus order.",
+    "Keep the product walkthrough, vacancy details and all three records.",
+    "The main action must lead to the same working hiring board."
+  ],
+  "directions": {
+    "editorial-spread": "Give the headline and introduction an editorial title spread above a panoramic team photograph. Separate the board from the photograph and lead the page into the workflow.",
+    "workspace-split": "Place the title beside the team photograph. Bridge the photograph and workflow with the working vacancy board overlapping the hero."
+  }
+}

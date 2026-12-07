@@ -1,19 +1,46 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Not Slop UI Builder · Examples</title>
-<style>
-* { box-sizing: border-box }
-body { margin: 0; background: #f9f9f6; color: #242927; font: 1rem/1.5 system-ui, sans-serif }
-main { max-width: 1280px; margin: auto; padding: 8vh clamp(1rem, 5vw, 4rem) }
-h1 { margin: 0; font-size: clamp(2.4rem, 6vw, 5rem); letter-spacing: -.055em; line-height: 1.05 }
-ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem }
-a { color: inherit; text-underline-offset: .2em }
-li a { display: block; font-size: 1.45rem; font-weight: 700 }
-img { display: block; width: 100%; aspect-ratio: 1.6; object-fit: cover; object-position: top; border: 1px solid #c7cbc7; margin-bottom: .7rem }
-p { margin: .5rem 0 1.5rem }
-:focus-visible { outline: 3px solid #28644a; outline-offset: 3px }
-</style></head>
-<body><main><h1>Not Slop UI Builder</h1><p>Three working examples built from short client briefs. <a href="https://github.com/programist78/not-slop-ui-builder">Get the skill on GitHub</a></p><ul>
-<li><a href="accounting/"><img src="screenshots/accounting.png" alt="">Accounting integration</a><p>Review document exceptions and prepare a pilot brief.</p></li>
-<li><a href="recruiting/"><img src="screenshots/recruiting.png" alt="">Recruiting SaaS</a><p>Find a stalled opening and its next decision.</p></li>
-<li><a href="developer/"><img src="screenshots/developer.png" alt="">Developer portfolio</a><p>Try two cases and read the developer’s résumé.</p></li>
-</ul></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore three interactive sites built with Not Slop UI Builder, an open-source agent skill for web design.">
+  <title>Example sites · Not Slop UI Builder</title>
+  <style>
+    * { box-sizing: border-box }
+    :root { color-scheme: light; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; color: #242725; background: #f7f7f4 }
+    body { margin: 0 }
+    .wrap { width: min(94%, 1500px); margin-inline: auto }
+    header { display: flex; justify-content: space-between; align-items: center; padding-block: 20px; border-bottom: 1px solid #b5bbb4; gap: 12px }
+    header strong { font-size: 1.05rem; letter-spacing: -.04em }
+    a { color: inherit; text-underline-offset: .24em }
+    header a { font-size: .9rem }
+    main { padding-block: clamp(32px, 6vw, 88px) }
+    h1 { font-size: clamp(3.2rem, 8vw, 8rem); line-height: .96; letter-spacing: -.065em; margin: 0 }
+    .intro { font-size: clamp(1.05rem, 1.6vw, 1.35rem); line-height: 1.45; max-width: 46ch; color: #525851; margin: 20px 0 clamp(30px, 5vw, 72px) }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(16px,2.4vw,36px) }
+    img { display: block; width: 100%; aspect-ratio: 1.6; height: auto; object-fit: cover; object-position: top; border: 1px solid #c8cbc5 }
+    li a { display: block; text-decoration: none }
+    h2 { display: flex; justify-content: space-between; align-items: baseline; margin: 16px 0 6px; font-size: clamp(1.5rem,2.4vw,2.7rem); line-height: 1.05; letter-spacing: -.05em }
+    h2 span { font-size: .65em; color: #526250 }
+    li a:hover h2 { text-decoration: underline; text-decoration-thickness: 1px }
+    li p { margin: 0; color: #4a544c; font-size: 1rem; line-height: 1.48; max-width: 39ch }
+    :focus-visible { outline: 3px solid #235c49; outline-offset: 4px }
+    @media (max-width: 780px) {
+      .wrap { width: 90% }
+      ul { grid-template-columns: 1fr; gap: 32px }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap"><strong>Not Slop UI Builder</strong><a href="https://github.com/programist78/not-slop-ui-builder">Get the skill ↗</a></header>
+  <main class="wrap">
+    <h1>Example sites</h1>
+    <p class="intro">Three briefs, three working sites. Open an example to explore the design and try its main interaction.</p>
+    <ul>
+      <li><a href="accounting/"><img src="screenshots/accounting.png" width="1440" height="900" alt=""><h2>Svereno <span aria-hidden="true">↗</span></h2></a><p>An accounting integration service. Review invoice exceptions and download a pilot brief.</p></li>
+      <li><a href="recruiting/"><img src="screenshots/recruiting.png" width="1440" height="900" alt=""><h2>Shortlist <span aria-hidden="true">↗</span></h2></a><p>A hiring team’s workspace. Find a stalled opening and the decision that will move it forward.</p><p><a href="recruiting/comparison.html" style="text-decoration:underline">Compare the editorial layout ↗</a></p></li>
+      <li><a href="developer/"><img src="screenshots/developer.png" width="1440" height="900" alt=""><h2>Anna Belova <span aria-hidden="true">↗</span></h2></a><p>A frontend developer’s portfolio. Try two case studies, including a keyboard-operated shipment table.</p></li>
+    </ul>
+  </main>
+</body>
+</html>
