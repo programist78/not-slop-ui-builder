@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anna Belova’s frontend portfolio, featuring React, TypeScript, data-heavy interfaces, and accessibility.">
+  <title>Anna Belova — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header frame">
+    <a class="identity" href="./" aria-label="Anna Belova, home">Anna Belova<span>.</span></a>
+    <nav aria-label="Portfolio navigation">
+      <a href="#work">Projects</a>
+      <a href="#resume">Résumé</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro frame" aria-labelledby="headline">
+      <div>
+        <h1 id="headline">Interfaces for<br> complex data<span>.</span></h1>
+        <p>I’m Anna Belova, a frontend developer working with React and TypeScript. I build tables, filters, and catalogs that are easy to use with a keyboard.</p>
+        <div class="actions">
+          <a class="primary" href="#resume">View résumé</a>
+          <a class="quiet" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <aside class="index" aria-label="Featured projects">
+        <a href="#supply"><span>Shipment Review</span><small>Shipment reconciliation</small><span class="arrow" aria-hidden="true"></span></a>
+        <a href="#route"><span>Exhibition Finder</span><small>Exhibition catalog</small><span class="arrow" aria-hidden="true"></span></a>
+      </aside>
+    </section>
+
+    <section class="work frame" id="work" aria-label="Projects">
+      <article class="case" id="supply">
+        <div class="case-copy">
+          <h2>Shipment Review</h2>
+          <p class="case-lead">Compare expected and received quantities.</p>
+          <p>I built a keyboard-navigable table with a pinned shipment column and a filter for discrepancies. The shipment ID stays visible as you scroll horizontally, and you can open any shipment’s details from its row.</p>
+          <div class="case-note">
+            <h3>Interaction details</h3>
+            <p>Tab takes you to the shipment controls. Use the arrow keys to browse rows and Enter to open a shipment. The details stay visible while you move between rows.</p>
+            <p>If filtering hides the selected shipment, the first visible shipment opens. Focus stays on the filter.</p>
+          </div>
+        </div>
+
+        <section class="demo supply" aria-labelledby="supply-demo">
+          <div class="demo-head">
+            <div><p class="demo-type">Interactive demo</p><h3 id="supply-demo">Shipment log</h3></div>
+            <label class="difference"><input id="difference" type="checkbox"> Discrepancies only</label>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption class="sr-only">Sample shipments</caption>
+              <thead><tr><th scope="col">Shipment</th><th scope="col">Warehouse</th><th scope="col">Expected</th><th scope="col">Received</th><th scope="col">Difference</th></tr></thead>
+              <tbody>
+                <tr data-delta="0"><th scope="row"><button type="button" class="shipment" aria-pressed="true" tabindex="0">SH-084</button></th><td>North</td><td>120</td><td>120</td><td>0</td></tr>
+                <tr data-delta="-12"><th scope="row"><button type="button" class="shipment" aria-pressed="false" tabindex="-1">SH-091</button></th><td>South</td><td>96</td><td>84</td><td>−12</td></tr>
+                <tr data-delta="6"><th scope="row"><button type="button" class="shipment" aria-pressed="false" tabindex="-1">SH-104</button></th><td>North</td><td>72</td><td>78</td><td>+6</td></tr>
+                <tr data-delta="0"><th scope="row"><button type="button" class="shipment" aria-pressed="false" tabindex="-1">SH-118</button></th><td>West</td><td>48</td><td>48</td><td>0</td></tr>
+                <tr data-delta="-4"><th scope="row"><button type="button" class="shipment" aria-pressed="false" tabindex="-1">SH-126</button></th><td>South</td><td>64</td><td>60</td><td>−4</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="shipment-details" id="shipment-details" aria-live="polite">
+            <strong>SH-084</strong><span>Expected 120 · received 120</span><span>Quantities match</span>
+          </div>
+        </section>
+      </article>
+
+      <article class="case route-case" id="route">
+        <div class="case-copy">
+          <h2>Exhibition Finder</h2>
+          <p class="case-lead">An exhibition catalog designed for phones.</p>
+          <p>I implemented date and topic filters, an empty state, and keyboard navigation. Each listing keeps the title, date, and venue together so exhibitions are easy to compare on a phone.</p>
+          <div class="case-note">
+            <h3>Interaction details</h3>
+            <p>Date and topic filters work together. Choose May 23 and Illustration to see the empty state. Both filters keep their selected values.</p>
+            <p>The filters use native select controls. Reset returns focus to the date so you can choose new filters with the keyboard.</p>
+          </div>
+        </div>
+
+        <section class="demo catalogue" aria-labelledby="route-demo">
+          <div class="demo-head">
+            <div><p class="demo-type">Interactive demo</p><h3 id="route-demo">May exhibitions</h3></div>
+          </div>
+          <div class="catalogue-filters">
+            <div><label for="date-filter">Date</label><select id="date-filter"><option value="">All dates</option><option value="16">May 16</option><option value="23">May 23</option></select></div>
+            <div><label for="topic-filter">Topic</label><select id="topic-filter"><option value="">All topics</option><option value="illustration">Illustration</option><option value="history">History</option></select></div>
+          </div>
+          <p id="catalogue-status" class="sr-only" role="status"></p>
+          <ul class="exhibits">
+            <li data-date="16" data-topic="illustration"><time datetime="2027-05-16"><small>May</small> 16</time><div><h4>Between the Covers</h4><p>Illustration · Print Gallery</p></div></li>
+            <li data-date="16" data-topic="illustration"><time datetime="2027-05-16"><small>May</small> 16</time><div><h4>Notes in the Margins</h4><p>Illustration · Reading Room</p></div></li>
+            <li data-date="23" data-topic="history"><time datetime="2027-05-23"><small>May</small> 23</time><div><h4>A City in Postcards</h4><p>History · Small Gallery</p></div></li>
+          </ul>
+          <div id="catalogue-empty" hidden>
+            <p>No exhibitions match this date and topic.</p>
+            <button type="button" class="reset" id="reset">Reset filters</button>
+          </div>
+        </section>
+      </article>
+    </section>
+
+    <section class="resume" aria-labelledby="resume">
+      <div class="resume-inner frame">
+        <div><h2 id="resume" tabindex="-1">Résumé</h2><p>Anna Belova · Frontend Developer</p></div>
+        <dl>
+          <div><dt>Seeking</dt><dd>Mid-level to senior frontend roles using React and TypeScript</dd></div>
+          <div><dt>Stack</dt><dd>React, TypeScript, JavaScript, HTML, CSS</dd></div>
+          <div><dt>Experience</dt><dd>Keyboard-navigable tables with pinned columns, catalog filters, accessible forms, and empty states.</dd></div>
+          <div><dt>Interests</dt><dd>Data-heavy interfaces and accessibility.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer frame"><span>Anna Belova</span><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
